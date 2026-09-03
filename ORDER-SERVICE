@@ -10,5 +10,8 @@ spring:
     hibernate:
       ddl-auto: update
     show-sql: true
-server:
-  port: 8081
+spring:
+  boot:
+    admin:
+      client:
+        url: http://localhost:1111
